@@ -20,7 +20,7 @@ Ett annat problem som kan uppstå är att produkter som Hjalmarssons företag be
 
 
 **Personas och Scenarios**
-
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/persona1.JPG)
 Johan Börjesson 35 år:
 
 Johan Börjesson är en glad rörläggare som har en fru och tre barn. På fritiden så gillar han att umgås med sin familj och att spela fotboll med oldbojsen i ÖJS. Han jobbar som rörläggare på Rör Gubbarna AB och har ungefär 10 års erfarenhet rörläggningsbranchen. Just nu är han med och lägger rör i de nya lägenheterna som byggs på Lindholmen Hisingen. I Johans vardag så är verktygen och maskinerna det viktigaste för att kunna ta sig igenom dagens arbete. 
