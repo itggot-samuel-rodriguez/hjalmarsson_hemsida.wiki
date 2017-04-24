@@ -5,7 +5,7 @@ Slutprojekt                                                 Samuel HR 2c
 
 Hemsida till företaget Hjalmarssons verktyg och maskiner AB.
 
-**Målanalys**
+# **Målanalys**
 
 Företaget Hjalmarssons verktyg och maskiner säljer och hyr ut maskiner till rörläggare, VVS och byggföretag inom fastighetsbranschen. Målgruppen är rörläggare från olika företag som köper och hyr maskiner. Det är även dem som är mest intresserade av vad företagets hemsida har att erbjuda. Rörläggare och leverantörer är heltidsarbetare, är mellan åldrarna 20-65 år och är i ett konstant behov av verktyg och maskiner i sitt arbete varje vardag.
 Företagets mål är att erbjuda alla kunder en god service och att ska hitta det de behöver och framför allt att de lämnar hemsidan/företaget med ett leende på läpparna.
