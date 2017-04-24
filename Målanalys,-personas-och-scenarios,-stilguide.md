@@ -20,7 +20,7 @@ Ett annat problem som kan uppstå är att produkter som Hjalmarssons företag be
 
 
 **Personas och Scenarios**
-![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/links.JPG)
+
 Johan Börjesson 35 år:
 
 Johan Börjesson är en glad rörläggare som har en fru och tre barn. På fritiden så gillar han att umgås med sin familj och att spela fotboll med oldbojsen i ÖJS. Han jobbar som rörläggare på Rör Gubbarna AB och har ungefär 10 års erfarenhet rörläggningsbranchen. Just nu är han med och lägger rör i de nya lägenheterna som byggs på Lindholmen Hisingen. I Johans vardag så är verktygen och maskinerna det viktigaste för att kunna ta sig igenom dagens arbete. 
@@ -53,7 +53,7 @@ Hemsidan är parallax och har 2 bakgrunder som rör sig i motsatt riktning när 
 Storleken på sidan ( bodyn ) är width: 100%   och på html är height: 200vh
 
 **Meny/navigation**
-
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/links.JPG)
 Här är navigeringen. Länkarna har
 
 font-size 200% ;
