@@ -61,21 +61,34 @@ font-size 200% ;
 color: yellow;
 
 textdecoration: none;
+
 padding-left/right: 80px;
+
 Diven som länkarna är i har
+
 height: 15 vh;
+
 background-color: black;
+
 align-items: center;
+
 justify-content: center;
+
 width: 100%;
-Knappar
+
+**Knappar**
+
 De enda knappar som min sida innehåller är de gula navigeringslänkarna som jag har beskrivit ovan under screenshotet på navigeringen. De är till för att navigera sig på hemsidan.
-Bilder
+
+**Bilder**
+
 Jag har på min hemsida 6 olika typer av bilder. De tre första bilderna är placerade på varandra för att bilda en parallax funktion. Dessa bilder är bakgrunden, mellangrunden och förgrunden. Bakgrunden är en suddig bild på företagets hus och är 600px hög och 1920px bred. Mellangrunden är logon och den är 1055px bred och 400px hög. Förgrunden är en bild på företagets chef och är 516px bred och 718px hög.
 Sedan har jag under rubriken leverantörer bilderna på alla leverantörer som företaget samarbetar med. Alla bilder har samma dimensioner och är 100px breda och 50px höga.
 Sen har jag även bilderna för alla produkter som företaget säljer och hyr ut. Storleken på dessa bilder är 300 bredd och 225 höjd.
 Ovanför footern på hemsidan har jag en till parallax bild som scrollar i motsatt riktning mot det man scrollar. Den bilden är 1920px bred och 1080px hög.
-Marginaler
+
+**Marginaler**
+
 .rubrik {
     display: flex;
     padding-bottom: 50px;
