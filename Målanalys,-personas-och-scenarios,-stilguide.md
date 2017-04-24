@@ -21,7 +21,7 @@ Ett annat problem som kan uppstå är att produkter som Hjalmarssons företag be
 
 # **Personas och Scenarios**
 
-![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/persona1.JPG)
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/persona2.JPG)
 
 Johan Börjesson 35 år:
 
@@ -32,7 +32,7 @@ Johan Börjesson är en glad rörläggare som har en fru och tre barn. På friti
 Johan har alltid gott med verktyg med sig till arbetet men idag är det något som fattas. Johans trogna pilspetsborr har gått sönder och är tvungen att bege sig till en verktygsaffär för att köpa en ny. Först så går han in på internet genom sin mobil och söker på de närmaste verktygsaffärerna. Där hittar han Hjalmarssons verktyg och maskiner AB. På Hjalmarssons hemsida trycker han på produktlänken och hittar snabbt att de säljer pilspetsborrar till bra pris. Han beger sig snabbt och kvickt till Hjalmarssons där han blir väl bemött av personalen och får en extra pilspetsborr på köpet. Glatt beger han sig tillbaka till arbetsplatsen och berättar för sina jobbkamrater om Hjalmarssons verktyg och maskiner AB.
 
 
-![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/persona2.JPG)
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/persona1.JPG)
 
 Åke Svensson 55 år:
 
