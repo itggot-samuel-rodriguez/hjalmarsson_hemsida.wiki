@@ -56,128 +56,30 @@ Hemsidan är parallax och har 2 bakgrunder som rör sig i motsatt riktning när 
 Storleken på sidan ( bodyn ) är width: 100%   och på html är height: 200vh
 
 **Meny/navigation**
+
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/links.JPG)
-Här är navigeringen. Länkarna har
 
-font-size 200% ;
+Här är navigeringen. Länkarna använder text-snittet "sans serif" och har en textstorlek på 200%. Länkarna har inget streck under sig och är gula. Länkarna har 160px mellanrum mellan varandra. Diven som länkarna ligger inuti är 15vh hög och 100% bred och har en svart bakgrundsfärg. All content inuti diven är centrerad.
 
-color: yellow;
-
-textdecoration: none;
-
-padding-left/right: 80px;
-
-Diven som länkarna är i har
-
-height: 15 vh;
-
-background-color: black;
-
-align-items: center;
-
-justify-content: center;
-
-width: 100%;
+Hemsidan innehåller: Header,Levenrantörer, Produkter, Öppettider, Kontakt och Om oss och sist en footer.
+I denna ordningen ligger sidan uppdelad i en hel sida. I Leverantörer ligger det bilder på alla företagets leverantörer. Det består av 4 lodräta bildrader som ligger bredvid varandra med 6 bilder i varje lista förutom den sista listan där det endast finns 3 bilder. Under Leverantörer ligger Produkter som består av 3 lodräta bildrader där varje bild har text under sig som beskriver storlekarna företaget har inne för varje produkt.
+Under Produkter ligger en parallax funktion. Det är en bild på insidan av företaget och när man scrollar förbi bilden så rör den sig i motsatt riktning. Under bilden ligger Öppettider, Kontakt och Om oss tillsammans på en sida och består av 3 rubriker med underrubriker under och sedan text under sig. Rubrikerna och underrubrikerna är skrivna i fet stil. Rubrik 1 och 2 ligger bredvid varandra och rubrik 3 ligger under dem med 50px marginal. Mellan rubrik 1 och 2 är mellanrummet är 100px.
+Footern är 15vh hög och 100% bred. Den har svart bakgrund och centrerad i footern med vit text står det "Hjalmarssons Verktyg och Maskiner AB" med textstorleken 100%.
 
 **Knappar**
 
 De enda knappar som min sida innehåller är de gula navigeringslänkarna som jag har beskrivit ovan under screenshotet på navigeringen. De är till för att navigera sig på hemsidan.
 
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/links.JPG)
+
 **Bilder**
 
 Jag har på min hemsida 6 olika typer av bilder. De tre första bilderna är placerade på varandra för att bilda en parallax funktion. Dessa bilder är bakgrunden, mellangrunden och förgrunden. Bakgrunden är en suddig bild på företagets hus och är 600px hög och 1920px bred. Mellangrunden är logon och den är 1055px bred och 400px hög. Förgrunden är en bild på företagets chef och är 516px bred och 718px hög.
-Sedan har jag under rubriken leverantörer bilderna på alla leverantörer som företaget samarbetar med. Alla bilder har samma dimensioner och är 100px breda och 50px höga.
+Sedan har jag under rubriken leverantörer bilderna på alla leverantörer som företaget samarbetar med. Alla bilder har samma dimensioner och är 100px breda och 50px höga. När man scrollar neråt så rör sig bakgrunden inte alls, mellangrunden rör sig långsamt uppåt och förgrunden rör sig dubbelt så snabbt som mellangrunden uppåt.
 Sen har jag även bilderna för alla produkter som företaget säljer och hyr ut. Storleken på dessa bilder är 300 bredd och 225 höjd.
 Ovanför footern på hemsidan har jag en till parallax bild som scrollar i motsatt riktning mot det man scrollar. Den bilden är 1920px bred och 1080px hög.
 
-**Marginaler**
 
-.rubrik {
-    
-display: flex;
-    
-padding-bottom: 50px;
-    
-padding-top: 80px;
-
-}
-
-.rubrik1 {
-    
-display: flex;
-    
-padding-bottom: 30px;
-    
-padding-top: 80px;
-    
-padding-left: 200px;
-    
-padding-right: 235px;
-    
-}
-
-.rubrik2 {
-    
-display: flex;
-    
-padding-bottom: 30px;
-    
-padding-top: 80px;
-    
-padding-right: 470px;
-    
-padding-left: 50px;
-
-}
-
-.rubrik3 {
-    
-display: flex;
-    
-padding-bottom: 30px;
-    
-padding-top: 80px;
-    
-padding-right: 470px;
-    
-padding-left: 200px;
-
-}
- 
-Alla rubriker på hemsidan har olika padding förutom padding-top. Samt har nästan alla underrubriker(bilder och text):
-
-.underrubrik1 {
-    
-padding-left: 200px;
-    
-height: 50px;
-    
-width: 450px;
-
-}
-
-.underrubrik2 {
-
-padding-left: 0px;
-    
-height: 50px;
-    
-width: 500px;
-
-}
-
-.underrubrik3 {
-
-padding-left: 200px;
-    
-height: 50px;
-
-width: 500px;
-
-}
- 
- 
-**Länkar**
 
 **Formulär**
 
