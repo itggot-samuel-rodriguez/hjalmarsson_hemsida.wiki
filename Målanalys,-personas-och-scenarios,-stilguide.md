@@ -90,48 +90,87 @@ Ovanför footern på hemsidan har jag en till parallax bild som scrollar i motsa
 **Marginaler**
 
 .rubrik {
-    display: flex;
-    padding-bottom: 50px;
-    padding-top: 80px;
+    
+display: flex;
+    
+padding-bottom: 50px;
+    
+padding-top: 80px;
+
 }
+
 .rubrik1 {
-    display: flex;
-    padding-bottom: 30px;
-    padding-top: 80px;
-    padding-left: 200px;
-    padding-right: 235px;
+    
+display: flex;
+    
+padding-bottom: 30px;
+    
+padding-top: 80px;
+    
+padding-left: 200px;
+    
+padding-right: 235px;
     
 }
+
 .rubrik2 {
-    display: flex;
-    padding-bottom: 30px;
-    padding-top: 80px;
-    padding-right: 470px;
-    padding-left: 50px;
+    
+display: flex;
+    
+padding-bottom: 30px;
+    
+padding-top: 80px;
+    
+padding-right: 470px;
+    
+padding-left: 50px;
+
 }
+
 .rubrik3 {
-    display: flex;
-    padding-bottom: 30px;
-    padding-top: 80px;
-    padding-right: 470px;
-    padding-left: 200px;
+    
+display: flex;
+    
+padding-bottom: 30px;
+    
+padding-top: 80px;
+    
+padding-right: 470px;
+    
+padding-left: 200px;
+
 }
  
 Alla rubriker på hemsidan har olika padding förutom padding-top. Samt har nästan alla underrubriker(bilder och text):
+
 .underrubrik1 {
-    padding-left: 200px;
-    height: 50px;
-    width: 450px;
+    
+padding-left: 200px;
+    
+height: 50px;
+    
+width: 450px;
+
 }
+
 .underrubrik2 {
-    padding-left: 0px;
-    height: 50px;
-    width: 500px;
+
+padding-left: 0px;
+    
+height: 50px;
+    
+width: 500px;
+
 }
+
 .underrubrik3 {
-    padding-left: 200px;
-    height: 50px;
-    width: 500px;
+
+padding-left: 200px;
+    
+height: 50px;
+
+width: 500px;
+
 }
  
  
