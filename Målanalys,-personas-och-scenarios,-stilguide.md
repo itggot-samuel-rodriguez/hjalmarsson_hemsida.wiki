@@ -116,9 +116,10 @@ Alla rubriker på hemsidan har olika padding förutom padding-top. Samt har näs
 }
  
  
-Länkar
+**Länkar**
 
-Formulär
-(Hemsidan använder sig ej av formulär)
+**Formulär**
 
-Färdig Prototyp
+**(Hemsidan använder sig ej av formulär)**
+
+**Färdig Prototyp**
