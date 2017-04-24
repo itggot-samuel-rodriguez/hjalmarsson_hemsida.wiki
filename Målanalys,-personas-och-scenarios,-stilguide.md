@@ -47,15 +47,21 @@ Den första texten på sidan är logon ( hjalmarssons verktyg och maskiner) och 
 Bakgrunder
 Färgtemat på min hemsida är svart, gult och vitt. Det gulsvarta kommer från logon som representerar företaget. Överst på sidan är den gulsvarta logon med svart text och gul bakgrund, under den ligger navigationen med länkar där texten är gul och bakgrunden är svart. Resten av sidan består av svart text med vit bakgrund, även bilder på samarbetande företag, bilder som har alla slags färger.
 Hemsidan är parallax och har 2 bakgrunder som rör sig i motsatt riktning när man scrollar på sidan. De bilderna som jag använde för parallaxen var först en blurred background där ett hus och en himmel var på bilden. Den andra parallax-bilden längre ner på sidan var insidan på företaget där man endast ser massor av verktyg som hänger på väggar.
-Sida
+
+**Sida**
+
 Storleken på sidan ( bodyn ) är width: 100%   och på html är height: 200vh
-Meny/navigation
+
+**Meny/navigation**
 
 Här är navigeringen. Länkarna har
+
 font-size 200% ;
+
 color: yellow;
- textdecoration: none;
- padding-left/right: 80px;
+
+textdecoration: none;
+padding-left/right: 80px;
 Diven som länkarna är i har
 height: 15 vh;
 background-color: black;
