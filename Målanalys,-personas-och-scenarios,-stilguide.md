@@ -1,9 +1,9 @@
 Welcome to the hjalmarsson_hemsida wiki!
 Slutprojekt                                                 Samuel HR 2c    
 
-Idé
+**Idé**
 Hemsida till företaget Hjalmarssons verktyg och maskiner AB.
-Målanalys
+**Målanalys**
 Företaget Hjalmarssons verktyg och maskiner säljer och hyr ut maskiner till rörläggare, VVS och byggföretag inom fastighetsbranschen. Målgruppen är rörläggare från olika företag som köper och hyr maskiner. Det är även dem som är mest intresserade av vad företagets hemsida har att erbjuda. Rörläggare och leverantörer är heltidsarbetare, är mellan åldrarna 20-65 år och är i ett konstant behov av verktyg och maskiner i sitt arbete varje vardag.
 Företagets mål är att erbjuda alla kunder en god service och att ska hitta det de behöver och framför allt att de lämnar hemsidan/företaget med ett leende på läpparna.
 Jag skapar en hemsida till ett företag som heter Hjalmarssons verktyg och maskiner AB. Hemsidan erbjuder alla verktyg och maskiner som är till salu och till uthyrning. 
@@ -16,13 +16,13 @@ Ett annat problem som kan uppstå är att produkter som Hjalmarssons företag be
 
 
 
-Personas och Scenarios
+**Personas och Scenarios**
 
 Johan Börjesson 35 år:
 
 Johan Börjesson är en glad rörläggare som har en fru och tre barn. På fritiden så gillar han att umgås med sin familj och att spela fotboll med oldbojsen i ÖJS. Han jobbar som rörläggare på Rör Gubbarna AB och har ungefär 10 års erfarenhet rörläggningsbranchen. Just nu är han med och lägger rör i de nya lägenheterna som byggs på Lindholmen Hisingen. I Johans vardag så är verktygen och maskinerna det viktigaste för att kunna ta sig igenom dagens arbete. 
 
-Scenario
+**Scenario**
 Johan har alltid gott med verktyg med sig till arbetet men idag är det något som fattas. Johans trogna pilspetsborr har gått sönder och är tvungen att bege sig till en verktygsaffär för att köpa en ny. Först så går han in på internet genom sin mobil och söker på de närmaste verktygsaffärerna. Där hittar han Hjalmarssons verktyg och maskiner AB. På Hjalmarssons hemsida trycker han på produktlänken och hittar snabbt att de säljer pilspetsborrar till bra pris. Han beger sig snabbt och kvickt till Hjalmarssons där han blir väl bemött av personalen och får en extra pilspetsborr på köpet. Glatt beger han sig tillbaka till arbetsplatsen och berättar för sina jobbkamrater om Hjalmarssons verktyg och maskiner AB.
 
 
@@ -31,11 +31,11 @@ Johan har alltid gott med verktyg med sig till arbetet men idag är det något s
 
 Åke Svensson är en redig gubbe i sina goa 50 och säger aldrig nej till ett rör. Han har jobbat hela sitt liv med bygg och rörläggeri och erfarenheten är på topp enligt hans egna mening. Åke bor hemma med sin jämnåriga hund regnar och sin fru Annika. Fritiden spenderar han på landet där han har ett torp som han gillar att renovera. Åke har jobbat för många företag men jobbar nu deltid för Anders rör och VVS AB. Maskiner och verktyg är A och O i hans dagliga arbete.
 
-Scenario
+**Scenario**
 Åke jobbar i ett hus man håller på att bygga i utkanten av Alingsås och är i behov av en rensspiral. Hans kompis som jobbar på Lindholmen tipsade honom om Hjalmarssons verktyg och maskiner AB och han bestämmer sig för att ta kontakt med dem. Han surfar in på Hjalmarssons hemsida och trycker på kontaktlänken. Därifrån så scrollas sidan ner till kontaktsidan där alla telefonnummer och mobilnummer står. Åke ringer upp företaget och bemöts med mycket god service. Han beställer en rensspiral genom telefon och får den  levererad där han jobbar inom en timme.
 
-Stilguide
-Text
+**Stilguide**
+**Text**
 Den första texten på sidan är logon ( hjalmarssons verktyg och maskiner) och där är texten customised på photoshop. Nedanför logon ligger länkarna och de har ”font-size 200%”och har font family ”sans serif”. Resten av sidans text består av rubriker och underrubriker som också är ”sans serif”. Skillnaden mellan underrubrikerna och rubrikerna är endast att rubrikerna är ”h1”.
 Bakgrunder
 Färgtemat på min hemsida är svart, gult och vitt. Det gulsvarta kommer från logon som representerar företaget. Överst på sidan är den gulsvarta logon med svart text och gul bakgrund, under den ligger navigationen med länkar där texten är gul och bakgrunden är svart. Resten av sidan består av svart text med vit bakgrund, även bilder på samarbetande företag, bilder som har alla slags färger.
