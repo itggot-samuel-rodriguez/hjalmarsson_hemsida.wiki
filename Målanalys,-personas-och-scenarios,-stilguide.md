@@ -79,7 +79,10 @@ När man scrollar nedåt så rör sig bakgrunden inte alls, mellangrunden rör s
 
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/snip_1.JPG)
 
-Under headern ligger leverantörbilderna på alla leverantörer som företaget samarbetar med. Alla bilder har samma dimensioner och är 100px breda och 50px höga. De ligger i 4 column-listor och varje lista innehåller 6 bilder förutom den sista listan som innehåller 3 bilder.
+Under headern ligger leverantörbilderna på alla leverantörer som företaget samarbetar med. Alla bilder har samma dimensioner och är 100px breda och 50px höga. De ligger i 4 column-listor och varje lista innehåller 6 bilder förutom den sista listan som innehåller 3 bilder:
+
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/snip_2.JPG)
+
 Under leverantörbilderna ligger produkt-sidan. Här ligger bilderna för alla produkter som företaget säljer och hyr ut. 
 Storleken på dessa bilder är 300 bredd och 225 höjd. Ovanför varje produktbild ligger det en text där det står namnet för respektive verktyg. Bilderna har produkterna med i bilden med vit bakgrund bakom.
 I diven för varje produktbild ligger det text-information under bilden om de storlekar som finns för respektive verktyg.
