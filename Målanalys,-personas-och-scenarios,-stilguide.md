@@ -90,7 +90,10 @@ Texten skriven under bilderna ligger i columns. Varje div med bekrivet innehåll
 
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/snip_3.JPG)
 
-Under produktsidan ligger den en parallax bild. Bilden är 1920px bred och 1080px hög och innehåller insidan på företaget.
+Under produktsidan ligger den en parallax bild. Bilden är 1920px bred och 1080px hög och innehåller insidan på företaget:
+
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/snip_4.JPG)
+
 
 
 **Formulär**
