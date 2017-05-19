@@ -75,7 +75,10 @@ De enda knappar som min sida innehåller är de gula navigeringslänkarna som ja
 ## **Bilder**
 
 Längst upp på sidan finns det tre bilder på varandra. Dessa bilder är bakgrunden, mellangrunden och förgrunden. Bakgrunden är en suddig bild på företagets hus och är 600px hög och 1920px bred. Mellangrunden är logon och den är 1055px bred och 400px hög. Förgrunden är en bild på företagets chef och är 516px bred och 718px hög.
-När man scrollar nedåt så rör sig bakgrunden inte alls, mellangrunden rör sig långsamt uppåt och förgrunden rör sig dubbelt så snabbt som mellangrunden uppåt.
+När man scrollar nedåt så rör sig bakgrunden inte alls, mellangrunden rör sig långsamt uppåt och förgrunden rör sig dubbelt så snabbt som mellangrunden uppåt: 
+
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/snip_1.JPG)
+
 Under headern ligger leverantörbilderna på alla leverantörer som företaget samarbetar med. Alla bilder har samma dimensioner och är 100px breda och 50px höga. De ligger i 4 column-listor och varje lista innehåller 6 bilder förutom den sista listan som innehåller 3 bilder.
 Under leverantörbilderna ligger produkt-sidan. Här ligger bilderna för alla produkter som företaget säljer och hyr ut. 
 Storleken på dessa bilder är 300 bredd och 225 höjd. Ovanför varje produktbild ligger det en text där det står namnet för respektive verktyg. Bilderna har produkterna med i bilden med vit bakgrund bakom.
