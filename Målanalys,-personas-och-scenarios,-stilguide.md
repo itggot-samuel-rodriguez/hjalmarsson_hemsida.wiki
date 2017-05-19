@@ -86,7 +86,10 @@ Under headern ligger leverantörbilderna på alla leverantörer som företaget s
 Under leverantörbilderna ligger produkt-sidan. Här ligger bilderna för alla produkter som företaget säljer och hyr ut. 
 Storleken på dessa bilder är 300 bredd och 225 höjd. Ovanför varje produktbild ligger det en text där det står namnet för respektive verktyg. Bilderna har produkterna med i bilden med vit bakgrund bakom.
 I diven för varje produktbild ligger det text-information under bilden om de storlekar som finns för respektive verktyg.
-Texten skriven under bilderna ligger i columns. Varje div med bekrivet innehåll ligger i en lista i column med 3 divvar under varandra med 2 likadana listor bredvid sig.
+Texten skriven under bilderna ligger i columns. Varje div med bekrivet innehåll ligger i en lista i column med 3 divvar under varandra med 2 likadana listor bredvid sig:
+
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/snip_3.JPG)
+
 Under produktsidan ligger den en parallax bild. Bilden är 1920px bred och 1080px hög och innehåller insidan på företaget.
 
 
