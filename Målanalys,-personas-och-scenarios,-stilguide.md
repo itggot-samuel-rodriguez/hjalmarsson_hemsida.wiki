@@ -42,7 +42,7 @@ Johan har alltid gott med verktyg med sig till arbetet men idag är det något s
 
 Åke jobbar i ett hus man håller på att bygga i utkanten av Alingsås och är i behov av en rensspiral. Hans kompis som jobbar på Lindholmen tipsade honom om Hjalmarssons verktyg och maskiner AB och han bestämmer sig för att ta kontakt med dem. Han surfar in på Hjalmarssons hemsida och trycker på kontaktlänken. Därifrån så scrollas sidan ner till kontaktsidan där alla telefonnummer och mobilnummer står. Åke ringer upp företaget och bemöts med mycket god service. Han beställer en rensspiral genom telefon och får den  levererad där han jobbar inom en timme.
 
-# **Stilguide**
+# # **Stilguide**
 
 **Text**
 
@@ -72,7 +72,7 @@ De enda knappar som min sida innehåller är de gula navigeringslänkarna som ja
 
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/links.JPG)
 
-**Bilder*
+**Bilder**
 
 Längst upp på sidan finns det tre bilder på varandra. Dessa bilder är bakgrunden, mellangrunden och förgrunden. Bakgrunden är en suddig bild på företagets hus och är 600px hög och 1920px bred. Mellangrunden är logon och den är 1055px bred och 400px hög. Förgrunden är en bild på företagets chef och är 516px bred och 718px hög.
 När man scrollar nedåt så rör sig bakgrunden inte alls, mellangrunden rör sig långsamt uppåt och förgrunden rör sig dubbelt så snabbt som mellangrunden uppåt.
