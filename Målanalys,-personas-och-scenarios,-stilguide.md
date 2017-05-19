@@ -95,9 +95,3 @@ Under produktsidan ligger den en parallax bild. Bilden är 1920px bred och 1080p
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/snip_4.JPG)
 
 
-
-**Formulär**
-
-**(Hemsidan använder sig ej av formulär)**
-
-**Färdig Prototyp**
