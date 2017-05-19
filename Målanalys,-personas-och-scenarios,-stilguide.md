@@ -72,13 +72,16 @@ De enda knappar som min sida innehåller är de gula navigeringslänkarna som ja
 
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/links.JPG)
 
-**Bilder**
+**Bilder*
 
-Jag har på min hemsida 6 olika typer av bilder. De tre första bilderna är placerade på varandra för att bilda en parallax funktion. Dessa bilder är bakgrunden, mellangrunden och förgrunden. Bakgrunden är en suddig bild på företagets hus och är 600px hög och 1920px bred. Mellangrunden är logon och den är 1055px bred och 400px hög. Förgrunden är en bild på företagets chef och är 516px bred och 718px hög.
-Sedan har jag under rubriken leverantörer bilderna på alla leverantörer som företaget samarbetar med. Alla bilder har samma dimensioner och är 100px breda och 50px höga. När man scrollar neråt så rör sig bakgrunden inte alls, mellangrunden rör sig långsamt uppåt och förgrunden rör sig dubbelt så snabbt som mellangrunden uppåt.
-Sen har jag även bilderna för alla produkter som företaget säljer och hyr ut. Storleken på dessa bilder är 300 bredd och 225 höjd.
-Ovanför footern på hemsidan har jag en till parallax bild som scrollar i motsatt riktning mot det man scrollar. Den bilden är 1920px bred och 1080px hög.
-
+Längst upp på sidan finns det tre bilder på varandra. Dessa bilder är bakgrunden, mellangrunden och förgrunden. Bakgrunden är en suddig bild på företagets hus och är 600px hög och 1920px bred. Mellangrunden är logon och den är 1055px bred och 400px hög. Förgrunden är en bild på företagets chef och är 516px bred och 718px hög.
+När man scrollar nedåt så rör sig bakgrunden inte alls, mellangrunden rör sig långsamt uppåt och förgrunden rör sig dubbelt så snabbt som mellangrunden uppåt.
+Under headern ligger leverantörbilderna på alla leverantörer som företaget samarbetar med. Alla bilder har samma dimensioner och är 100px breda och 50px höga. De ligger i 4 column-listor och varje lista innehåller 6 bilder förutom den sista listan som innehåller 3 bilder.
+Under leverantörbilderna ligger produkt-sidan. Här ligger bilderna för alla produkter som företaget säljer och hyr ut. 
+Storleken på dessa bilder är 300 bredd och 225 höjd. Ovanför varje produktbild ligger det en text där det står namnet för respektive verktyg. Bilderna har produkterna med i bilden med vit bakgrund bakom.
+I diven för varje produktbild ligger det text-information under bilden om de storlekar som finns för respektive verktyg.
+Texten skriven under bilderna ligger i columns. Varje div med bekrivet innehåll ligger i en lista i column med 3 divvar under varandra med 2 likadana listor bredvid sig.
+Under produktsidan ligger den en parallax bild. Bilden är 1920px bred och 1080px hög och innehåller insidan på företaget.
 
 
 **Formulär**
