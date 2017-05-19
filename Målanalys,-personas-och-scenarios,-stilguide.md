@@ -42,20 +42,20 @@ Johan har alltid gott med verktyg med sig till arbetet men idag är det något s
 
 Åke jobbar i ett hus man håller på att bygga i utkanten av Alingsås och är i behov av en rensspiral. Hans kompis som jobbar på Lindholmen tipsade honom om Hjalmarssons verktyg och maskiner AB och han bestämmer sig för att ta kontakt med dem. Han surfar in på Hjalmarssons hemsida och trycker på kontaktlänken. Därifrån så scrollas sidan ner till kontaktsidan där alla telefonnummer och mobilnummer står. Åke ringer upp företaget och bemöts med mycket god service. Han beställer en rensspiral genom telefon och får den  levererad där han jobbar inom en timme.
 
-# # **Stilguide**
+# **Stilguide**
 
-**Text**
+## **Text**
 
 Den första texten på sidan är logon ( hjalmarssons verktyg och maskiner) och där är texten customised på photoshop. Nedanför logon ligger länkarna och de har ”font-size 200%”och har font family ”sans serif”. Resten av sidans text består av rubriker och underrubriker som också är ”sans serif”. Skillnaden mellan underrubrikerna och rubrikerna är endast att rubrikerna är ”h1”.
 Bakgrunder
 Färgtemat på min hemsida är svart, gult och vitt. Det gulsvarta kommer från logon som representerar företaget. Överst på sidan är den gulsvarta logon med svart text och gul bakgrund, under den ligger navigationen med länkar där texten är gul och bakgrunden är svart. Resten av sidan består av svart text med vit bakgrund, även bilder på samarbetande företag, bilder som har alla slags färger.
 Hemsidan är parallax och har 2 bakgrunder som rör sig i motsatt riktning när man scrollar på sidan. De bilderna som jag använde för parallaxen var först en blurred background där ett hus och en himmel var på bilden. Den andra parallax-bilden längre ner på sidan var insidan på företaget där man endast ser massor av verktyg som hänger på väggar.
 
-**Sida**
+## **Sida**
 
 Storleken på sidan ( bodyn ) är width: 100%   och på html är height: 200vh
 
-**Meny/navigation**
+## **Meny/navigation**
 
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/links.JPG)
 
@@ -66,13 +66,13 @@ I denna ordningen ligger sidan uppdelad i en hel sida. Headern består av bakgru
 Under Produkter ligger en parallax funktion. Det är en bild på insidan av företaget och när man scrollar förbi bilden så rör den sig i motsatt riktning. Under bilden ligger Öppettider, Kontakt och Om oss tillsammans på en sida och består av 3 rubriker med underrubriker under och sedan text under sig. Rubrikerna och underrubrikerna är skrivna i fet stil. Rubrik 1 och 2 ligger bredvid varandra och rubrik 3 ligger under dem med 50px marginal. Mellan rubrik 1 och 2 är mellanrummet är 100px.
 Footern är 15vh hög och 100% bred. Den har svart bakgrund och centrerad i footern med vit text står det "Hjalmarssons Verktyg och Maskiner AB" med textstorleken 100%.
 
-**Knappar**
+## **Knappar**
 
 De enda knappar som min sida innehåller är de gula navigeringslänkarna som jag har beskrivit ovan under screenshotet på navigeringen. De är till för att navigera sig på hemsidan.
 
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/links.JPG)
 
-**Bilder**
+## **Bilder**
 
 Längst upp på sidan finns det tre bilder på varandra. Dessa bilder är bakgrunden, mellangrunden och förgrunden. Bakgrunden är en suddig bild på företagets hus och är 600px hög och 1920px bred. Mellangrunden är logon och den är 1055px bred och 400px hög. Förgrunden är en bild på företagets chef och är 516px bred och 718px hög.
 När man scrollar nedåt så rör sig bakgrunden inte alls, mellangrunden rör sig långsamt uppåt och förgrunden rör sig dubbelt så snabbt som mellangrunden uppåt.
