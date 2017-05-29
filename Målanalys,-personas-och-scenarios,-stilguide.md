@@ -94,4 +94,8 @@ Under produktsidan ligger den en parallax bild. Bilden är 1920px bred och 1080p
 
 ![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/snip_4.JPG)
 
+Längst ner på sidan ligger footern. Den består av två övre rubriker med text under sig. rubriken tillsammans med texten ligger i columns medans varje rubrik och text ligger bredvid andra dylika i row.
+Under de två övre rubrikerna ligger det fyra underrubriker, även dem har text under sig. Även dessa rubriker ligger tillsammans med texter i columns medans tillsammans med de andra rubrikerna och texterna ligger de i row.
+
+
 
