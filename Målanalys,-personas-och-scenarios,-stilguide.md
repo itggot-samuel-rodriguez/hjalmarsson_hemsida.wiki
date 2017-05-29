@@ -98,4 +98,4 @@ Längst ner på sidan ligger footern. Den består av två övre rubriker med tex
 Under de två övre rubrikerna ligger det fyra underrubriker, även dem har text under sig. Även dessa rubriker ligger tillsammans med texter i columns medans tillsammans med de andra rubrikerna och texterna ligger de i row.
 
 
-
+![](https://github.com/itggot-samuel-rodriguez/hjalmarsson_hemsida/blob/master/footer.JPG)
